@@ -1,7 +1,6 @@
 # Active Directory Centralized Management
 
-
-active-directory-centralized-management.png
+![Active Directory Diagram](active-directory-centralized-management.drawio%20(1).png)
 
 
 ## 📌 Proje Hakkında
