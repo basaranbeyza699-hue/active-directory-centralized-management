@@ -1,5 +1,9 @@
 # Active Directory Centralized Management
 
+
+active-directory-centralized-management.png
+
+
 ## 📌 Proje Hakkında
 
 Bu proje, Microsoft Active Directory Domain Services (AD DS) kullanılarak oluşturulan merkezi yönetim mimarisini göstermektedir.
